@@ -1,6 +1,6 @@
 # 📋 eisenhower-postits - Organize tasks as glassy sticky notes
 
-[![Download eisenhower-postits](https://img.shields.io/badge/⬇️%20Download%20Now-eisenhower--postits-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUPREME-Snaze/eisenhower-postits)
+[![Download eisenhower-postits](https://img.shields.io/badge/⬇️%20Download%20Now-eisenhower--postits-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUPREME-Snaze/eisenhower-postits/releases)
 
 **eisenhower-postits** is a plugin for the note-taking app Obsidian. It turns any ordinary note into a glassy, good-looking Eisenhower matrix — the classic "urgent versus important" priority grid — and lets you organize your tasks as sticky notes that you can drag, sort, and rearrange.
 
@@ -10,7 +10,7 @@ If you have ever stared at a long to-do list and had no idea what to tackle firs
 
 Visit this link to download the application:
 
-[![Download eisenhower-postits](https://img.shields.io/badge/⬇️%20Download%20eisenhower--postits-random%20colors-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUPREME-Snaze/eisenhower-postits)
+[![Download eisenhower-postits](https://img.shields.io/badge/⬇️%20Download%20eisenhower--postits-random%20colors-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUPREME-Snaze/eisenhower-postits/releases)
 
 Follow these simple steps. No programming knowledge is needed.
 
@@ -98,7 +98,7 @@ The glassy appearance is designed to be easy on the eyes, but you can adjust it 
 
 Full details, updates, and the download page are all available here:
 
-[![Open the eisenhower-postits page](https://img.shields.io/badge/🔗%20Open%20Repository-eisenhower--postits-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUPREME-Snaze/eisenhower-postits)
+[![Open the eisenhower-postits page](https://img.shields.io/badge/🔗%20Open%20Repository-eisenhower--postits-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUPREME-Snaze/eisenhower-postits/releases)
 
 Visit this link to download the application and get started today. Your notes are waiting to become a board you can actually think with.
 
